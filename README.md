@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2a44,100:3b5bdb&height=190&section=header&text=Parsa%20Abolhasani%20Rad&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Blockchain%20%26%20Web3%20Developer%20%C2%B7%20Solidity%20Engineer&descSize=18&descAlignY=60" alt="header" />
-
-<a href="https://github.com/ParsaAbolhasani">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=5C7CFA&center=true&vCenter=true&width=640&lines=Smart+Contract+Architecture;NFT+%C2%B7+DeFi+%C2%B7+Tokenomics;Liquidity+Pools+%26+Web3+Infrastructure;Building+production-scale+blockchain+systems" alt="typing" />
-</a>
+<img src="https://raw.githubusercontent.com/ParsaAbolhasani/ParsaAbolhasani/main/assets/banner.svg" alt="Parsa Abolhasani Rad - Blockchain & Web3 Developer" width="100%" />
 
 <p>
   <img src="https://img.shields.io/github/followers/ParsaAbolhasani?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22" alt="followers" />
@@ -130,7 +126,5 @@ Let's talk.
 <br><br>
 
 ⭐ *If you like my work, feel free to star a repo!* ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b5bdb,50:1f2a44,100:0d1117&height=100&section=footer" alt="footer" />
 
 </div>
